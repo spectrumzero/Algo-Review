@@ -502,7 +502,7 @@ class Solution {
 
 生成杨辉三角的前 `numRows` 行，`numRows` ≥ 1。
 
-![image.png](Assets/Dynamic%20Programming/image.png)
+![image.png](../Assets/Dynamic%20Programming/image.png)
 
 > 模拟或基础动态规划。递推公式：$dp[i][j] = dp[i-1][j-1] + dp[i-1][j]$。
 > 每一行的首尾元素恒为 1，中间元素由上一行肩上两个元素相加得到。
@@ -891,7 +891,7 @@ class Solution {
 
 一个 m 行 n 列的格子。机器人站在左上角，每次只能向下或向右移动一步，问一共有多少种方式可以到达最右下角。
 
-![image.png](Assets/Dynamic%20Programming/image%201.png)
+![image.png](../Assets/Dynamic%20Programming/image%201.png)
 
 > 二维网格 DP。定义 `dp[i][j]` 为到达 $(i, j)$ 的路径数。递推公式：$dp[i][j] = dp[i-1][j] + dp[i][j-1]$。
 > 优化思路：空间压缩。因为当前行只依赖于上一行和当前行的前一个元素，可以使用一维数组滚动更新。`dp[j] = dp[j] + dp[j-1]`（等式右边的 `dp[j]` 代表来自上方，`dp[j-1]` 代表来自左方）。

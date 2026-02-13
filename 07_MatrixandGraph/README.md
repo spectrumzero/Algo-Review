@@ -8,7 +8,7 @@
 
 顺时针地螺旋遍历一个矩阵，返回遍历的结果。
 
-![image.png](Assets/Matrix%20and%20Graph/image.png)
+![image.png](../Assets/Matrix%20and%20Graph/image.png)
 
 > 模拟法。维护四个边界：`top`, `bottom`, `left`, `right`。按照 右 -> 下 -> 左 -> 上 的顺序遍历。每遍历完一条边，更新对应的边界（例如遍历完上方，`top++`）。注意在每次更新边界后都要检查是否需要退出循环（`if (top > bottom) break;` 等），防止越界重复访问。
 >
@@ -63,7 +63,7 @@ class Solution {
 
 给你一个正整数 `n` ，生成一个包含 `1` 到 `n2` 所有元素，且元素按顺时针顺序螺旋排列的 `n x n` 正方形矩阵 `matrix` 。
 
-![image.png](Assets/Matrix%20and%20Graph/image%201.png)
+![image.png](../Assets/Matrix%20and%20Graph/image%201.png)
 
 > 逻辑同上。维护四个边界和当前要填入的数字 `num`。
 >

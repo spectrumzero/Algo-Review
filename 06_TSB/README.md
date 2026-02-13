@@ -36,7 +36,7 @@ class Solution {
 
 看图比较好，数组的元素为高度。
 
-![image.png](Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image.png)
+![image.png](../Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image.png)
 
 > 双指针（对撞指针）。`left` 指向头，`right` 指向尾。面积 = `(right - left) * min(height[left], height[right])`。
 > 关键策略：每次移动**高度较小**的那根柱子。因为宽度一定会减小，只有保留较高的柱子并尝试替换较矮的柱子，才有可能找到更高的柱子从而增加面积。
@@ -70,7 +70,7 @@ class Solution {
 
 给你一个高度数组表示每一个柱子的高度，判断按顺序排列的柱子所组成的容器最多能接多少雨水。宽度为1。
 
-![image.png](Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image%201.png)
+![image.png](../Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image%201.png)
 
 解法一：DP
 
@@ -537,7 +537,7 @@ class Solution {
 
 给你一个整数 `target` ，如果 `target` 在矩阵中，返回 `true` ；否则，返回 `false` 。
 
-![image.png](Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image%202.png)
+![image.png](../Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image%202.png)
 
 > 虚拟一维数组。由于矩阵特性，可以将其视为一个展开的有序一维数组。对索引 `0` 到 `m*n-1` 进行二分查找，通过 `matrix[mid / n][mid % n]` 还原二维坐标。
 >
@@ -576,7 +576,7 @@ class Solution {
 
 给你一个整数 `target` ，如果 `target` 在矩阵中，返回 `true` ；否则，返回 `false` 。
 
-![image.png](Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image%203.png)
+![image.png](../Assets/Two%20Pointers%20&%20Sliding%20Window%20&%20Binary%20Search/image%203.png)
 
 > 从右上角出发：若当前值大于 `target`，只能向左移动（排除当前列）；若当前值小于 `target`，只能向下移动（排除当前行）。类似二叉搜索树。
 >

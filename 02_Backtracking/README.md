@@ -614,7 +614,7 @@ class Solution {
 
 给定一个预先填满了`.`和`1~9`字符的数独棋盘，该数独只有一个解，返回这个解。
 
-![image.png](Assets/Backtracking/image.png)
+![image.png](../Assets/Backtracking/image.png)
 
 > 使用二维回溯法。寻找棋盘上的下一个空位（`.`），尝试填入 1-9 的数字。填入前检查行、列、九宫格内是否冲突。如果合法则递归填充下一个空位。若所有尝试均失败，则回溯。一旦找到一个可行解，立即返回 `true` 停止搜索。
 >
@@ -697,7 +697,7 @@ class Solution {
 
 给你一个字符棋盘和一个单词字符串，判断是否能在这个棋盘中找到这个单词。单词的字符在棋盘中要是相邻的，不能重复使用同一个单元格。
 
-![image.png](Assets/Backtracking/image%201.png)
+![image.png](../Assets/Backtracking/image%201.png)
 
 > 遍历棋盘的每个位置作为起点进行 DFS。在 DFS 中，检查边界越界、字符匹配以及当前格子是否已访问。如果当前字符匹配，标记该格子为已访问，并递归尝试上下左右四个方向。如果四个方向都不可行，则回溯（撤销访问标记）并返回 false。
 >

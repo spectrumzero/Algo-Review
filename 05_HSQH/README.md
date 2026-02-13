@@ -423,7 +423,7 @@ class Solution {
 
 给你一个宽度为1的柱子的高度数组，返回这个柱状图所能勾勒出的最大矩形面积。
 
-![image.png](Assets/HashTable,%20Stack,%20Queue%20and%20Heap/image.png)
+![image.png](../Assets/HashTable,%20Stack,%20Queue%20and%20Heap/image.png)
 
 > 单调栈（递增）。
 > 核心思路：对于每一根柱子，找到其左右两边第一个比它矮的柱子，这两个边界决定了以当前柱子高度为矩形高度的最大宽度。栈存储索引。当遇到比栈顶矮的元素时，说明确定了栈顶元素的右边界（当前元素索引）和左边界（新栈顶索引），此时弹出栈顶并计算面积。

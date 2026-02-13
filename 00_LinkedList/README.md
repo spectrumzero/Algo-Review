@@ -44,7 +44,7 @@ class Solution {
 
 对链表的节点本身进行两两交换：
 
-![image.png](Assets/Linked%20List/image.png)
+![image.png](../Assets/Linked%20List/image.png)
 
 **递归法：**
 
@@ -163,7 +163,7 @@ class Solution {
 
 判断两个链表是否有交点，如果有则返回起始交点，没有则返回 `null` 。
 
-![image.png](Assets/Linked%20List/image%201.png)
+![image.png](../Assets/Linked%20List/image%201.png)
 
 > 双指针浪漫相遇。指针 A 走完链表 A 后走链表 B，指针 B 走完链表 B 后走链表 A。这样两个指针走的路径长度都是 $len(A) + len(B)$。如果相交，它们会在交点相遇；如果不相交，它们会同时到达 `null`。
 >
@@ -265,7 +265,7 @@ public class Solution {
 
 给你一个链表，判断该链表是否回文。
 
-![image.png](Assets/Linked%20List/image%202.png)
+![image.png](../Assets/Linked%20List/image%202.png)
 
 > 快慢指针找中点 + 反转后半部分。
 > 1. 使用快慢指针找到链表中点。
@@ -336,7 +336,7 @@ class Solution {
 
 将两个升序链表合并为一个新的升序链表后返回。
 
-![image.png](Assets/Linked%20List/image%203.png)
+![image.png](../Assets/Linked%20List/image%203.png)
 
 **迭代法：**
 
@@ -415,7 +415,7 @@ class Solution {
 
 给你两个非空链表，每一个链表逆位后都表示一个数字，由此将这两个数字相加，得到的结果是新链表的逆位表示，返回这个新的链表。
 
-![image.png](Assets/Linked%20List/image%204.png)
+![image.png](../Assets/Linked%20List/image%204.png)
 
 > 模拟竖式加法。同时遍历两个链表，逐位相加，并维护一个 `carry`（进位）。`digit = val1 + val2 + carry`。新节点值为 `digit % 10`，新 `carry` 为 `digit / 10`。注意：链表长度可能不同（视为 0），最后可能还有进位需要新建节点。
 >

@@ -111,7 +111,7 @@ class Solution {
 
 判断一个二叉树是否对称：
 
-![image.png](Assets/Binary%20Tree/image.png)
+![image.png](../Assets/Binary%20Tree/image.png)
 
 > 判断对称性即判断两棵子树（左子树 $L$ 和右子树 $R$）是否互为镜像。递归比较：
 > 1. 根节点值相等。
@@ -251,7 +251,7 @@ class Solution {
 
 翻转一棵二叉树后返回，翻转就是把一颗树下的左右子树进行翻转。
 
-![image.png](Assets/Binary%20Tree/image%201.png)
+![image.png](../Assets/Binary%20Tree/image%201.png)
 
 > 递归遍历二叉树。对于当前节点，交换其左子节点和右子节点（指针交换）。然后递归地对原左子树和原右子树进行翻转。前序或后序遍历均可实现。
 >
@@ -284,7 +284,7 @@ class Solution {
 
 根据前序遍历的结果和中序遍历的结果来构造二叉树并返回。
 
-![image.png](Assets/Binary%20Tree/image%202.png)
+![image.png](../Assets/Binary%20Tree/image%202.png)
 
 > 利用遍历性质构造。
 > 1. **前序**的第一个元素一定是根节点。
@@ -338,7 +338,7 @@ class Solution {
 
 根据后续和中序遍历的结果来构造二叉树并返回。
 
-![image.png](Assets/Binary%20Tree/image%203.png)
+![image.png](../Assets/Binary%20Tree/image%203.png)
 
 > 逻辑同上。区别在于**后序**遍历的**最后**一个元素是根节点。同样通过中序确定左右子树的长度，然后在后序数组中划分对应区间。
 >
@@ -424,7 +424,7 @@ class Solution {
 
 将一个二叉树展开为链表，链表最后的顺序为原二叉树前序遍历的顺序。
 
-![image.png](Assets/Binary%20Tree/image%204.png)
+![image.png](../Assets/Binary%20Tree/image%204.png)
 
 > 使用后序遍历（递归）的思想。
 > 1. 先递归展开左子树，再递归展开右子树。
